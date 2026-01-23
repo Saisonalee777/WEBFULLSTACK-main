@@ -1,9 +1,9 @@
-let name = "Omshakti";
+let name = "SaiSonalee";
 let city = 'Delhi';
 console.log(`My name is ${name} and I live in ${city}.`);
 //connecting strings
-let firstName = "Om";
-let lastName = "Shakti";
+let firstName = "Sai";
+let lastName = "Sonalee";
 
 console.log(firstName + " " + lastName);
 console.log(`${firstName} ${lastName}`);

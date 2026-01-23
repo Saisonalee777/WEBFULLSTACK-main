@@ -1,4 +1,4 @@
-let name = "Om";
+let name = "sai";
 
 for (let i = 0; i < name.length; i++) {
   console.log(name[i]);
